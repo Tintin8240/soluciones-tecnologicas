@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Soluciones Tecnológicas: mantenimiento de computadores, redes Wi-Fi, MikroTik y soporte técnico.">
+    <title>Soluciones Tecnológicas | Servicio Técnico</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #071426;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0b1d35;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 1px solid #173b62;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 440px;
+            padding: 90px 8%;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(120deg, #071426, #103b68);
+        }
+
+        .hero-content {
+            max-width: 720px;
+        }
+
+        .hero h1 {
+            font-size: clamp(34px, 5vw, 55px);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #c5d6e8;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #38bdf8;
+            color: #071426;
+        }
+
+        section {
+            padding: 75px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #b8c9dc;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .service-card {
+            background: #10243d;
+            padding: 28px;
+            border: 1px solid #1d4266;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .service-icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: #c5d6e8;
+            font-size: 14px;
+        }
+
+        .about {
+            background: #0b1d35;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            color: #c5d6e8;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            color: #c5d6e8;
+            margin-bottom: 25px;
+        }
+
+        footer {
+            background: #030c18;
+            text-align: center;
+            padding: 25px;
+            color: #91a7bf;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 14px;
+            }
+
+            .hero {
+                padding: 65px 7%;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SOLUCIONES TECNOLÓGICAS</div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <h1>La tecnología que necesitas, <span>en buenas manos.</span></h1>
+
+                <p>
+                    Soluciones informáticas, mantenimiento de computadores,
+                    redes Wi-Fi y soporte técnico para tu hogar o negocio.
+                </p>
+
+                <a href="#servicios" class="button">
+                    Conoce nuestros servicios
+                </a>
+            </div>
+        </section>
+
+        <section id="servicios">
+            <div class="section-title">
+                <h2>Nuestros servicios</h2>
+                <p>Soluciones tecnológicas para tus necesidades.</p>
+            </div>
+
+            <div class="services">
+
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Mantenimiento de computadores</h3>
+                    <p>
+                        Mantenimiento preventivo, diagnóstico y optimización
+                        de equipos informáticos.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📡</div>
+                    <h3>Redes y Wi-Fi</h3>
+                    <p>
+                        Configuración de redes inalámbricas y solución
+                        de problemas de conectividad.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3>Configuración MikroTik</h3>
+                    <p>
+                        Asesoría y configuración de routers y administración
+                        de redes.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Soporte técnico remoto</h3>
+                    <p>
+                        Orientación y asistencia informática a distancia
+                        para resolver problemas tecnológicos.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Electrónica</h3>
+                    <p>
+                        Diagnóstico y asesoría en soluciones electrónicas
+                        básicas.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🖥️</div>
+                    <h3>Páginas web</h3>
+                    <p>
+                        Diseño de páginas web modernas para empresas,
+                        emprendimientos y profesionales.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about" id="nosotros">
+            <div class="section-title">
+                <h2>Sobre nosotros</h2>
+            </div>
+
+            <p>
+                Somos un proyecto dedicado a ofrecer soluciones tecnológicas
+                mediante servicios informáticos, redes, mantenimiento y
+                herramientas digitales. Nuestro objetivo es brindar atención
+                clara, confiable y profesional.
+            </p>
+        </section>
+
+        <section class="contact" id="contacto">
+            <div class="section-title">
+                <h2>¿Necesitas ayuda?</h2>
+            </div>
+
+            <p>
+                Estamos preparados para ayudarte con tus necesidades
+                tecnológicas.
+            </p>
+
+            <a href="mailto:contacto@ejemplo.com" class="button">
+                Escríbenos por correo
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Soluciones Tecnológicas. Todos los derechos reservados.</p>
+        <p>Diseño web y soluciones informáticas.</p>
+    </footer>
+<!-- BOTÓN FLOTANTE DE WHATSAPP -->
+<a href="https://wa.me/573107375025?text=Hola%2C%20estoy%20interesado%20en%20sus%20servicios."
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contactar por WhatsApp">
+
+    <span>WhatsApp</span>
+    <strong>✆</strong>
+
+</a>
+
+<style>
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    z-index: 9999;
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    background: #128C7E;
+    transform: scale(1.05);
+}
+
+.whatsapp-float strong {
+    font-size: 24px;
+}
+
+@media (max-width: 600px) {
+    .whatsapp-float {
+        bottom: 18px;
+        right: 15px;
+    }
+}
+</style>
+</body>
+</html>
