@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios de configuración, administración, seguridad y soporte técnico para routers MikroTik.">
+    <title>Configuración MikroTik | Soluciones Tecnológicas</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071426;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0b1f38;
+            padding: 30px 15px;
+            text-align: center;
+            border-bottom: 3px solid #00aaff;
+        }
+
+        header h1 {
+            color: #00aaff;
+            font-size: 32px;
+        }
+
+        header p {
+            color: #d5e8ff;
+            margin-top: 8px;
+        }
+
+        .contenedor {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .introduccion {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .introduccion h2 {
+            color: #00aaff;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        .introduccion p {
+            max-width: 850px;
+            margin: auto;
+            color: #d5e8ff;
+        }
+
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+        }
+
+        .tarjeta {
+            display: flex;
+            flex-direction: column;
+            background: #102b49;
+            border: 1px solid #087fc0;
+            border-radius: 12px;
+            padding: 24px;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+            border-color: #00aaff;
+        }
+
+        .tarjeta h3 {
+            color: #00b7ff;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .tarjeta p {
+            color: #d5e8ff;
+            flex-grow: 1;
+            margin-bottom: 18px;
+        }
+
+        .boton {
+            display: inline-block;
+            margin: 8px 5px;
+            padding: 12px 22px;
+            background: #008ee8;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            text-align: center;
+            transition: background 0.3s;
+        }
+
+        .boton:hover {
+            background: #00b7ff;
+        }
+
+        .boton-whatsapp {
+            background: #168b45;
+        }
+
+        .boton-whatsapp:hover {
+            background: #20aa58;
+        }
+
+        .contacto {
+            text-align: center;
+            margin-top: 45px;
+            padding: 35px 20px;
+            background: #0b1f38;
+            border: 1px solid #087fc0;
+            border-radius: 12px;
+        }
+
+        .contacto h2 {
+            color: #00aaff;
+            margin-bottom: 15px;
+        }
+
+        .contacto p {
+            color: #d5e8ff;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .otra-necesidad {
+            margin-top: 25px;
+            padding: 25px 15px;
+            background: #102b49;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .otra-necesidad h3 {
+            color: #00b7ff;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 35px;
+            background: #06101e;
+            color: #b8cce0;
+        }
+
+        .whatsapp-flotante {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            background: #168b45;
+            color: white;
+            text-decoration: none;
+            padding: 14px 19px;
+            border-radius: 30px;
+            font-weight: bold;
+            box-shadow: 0 3px 12px #0008;
+            z-index: 1000;
+        }
+
+        .whatsapp-flotante:hover {
+            background: #20aa58;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 26px;
+            }
+
+            .introduccion h2 {
+                font-size: 24px;
+            }
+
+            .contenedor {
+                padding: 30px 15px;
+            }
+
+            .tarjeta {
+                padding: 20px;
+            }
+
+            .whatsapp-flotante {
+                right: 12px;
+                bottom: 12px;
+                padding: 12px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Configuración MikroTik</h1>
+        <p>Administración, seguridad y optimización de redes</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="introduccion">
+            <h2>Soluciones Profesionales en MikroTik</h2>
+            <p>
+                Ofrecemos servicios de configuración, administración,
+                mantenimiento y soporte técnico para equipos MikroTik.
+                Trabajamos en soluciones para hogares, empresas y
+                proveedores de servicios de Internet.
+                Te ayudamos a tener una red organizada, segura y eficiente.
+            </p>
+        </section>
+
+        <section class="servicios">
+
+            <article class="tarjeta">
+                <h3>Configuración Inicial</h3>
+                <p>
+                    Configuración básica de routers MikroTik,
+                    interfaces, direcciones IP y parámetros
+                    necesarios para poner en funcionamiento tu red.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20asesor%C3%ADa%20para%20la%20configuraci%C3%B3n%20inicial%20de%20un%20MikroTik."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Redes LAN y WAN</h3>
+                <p>
+                    Organización y configuración de redes locales
+                    y conexiones a Internet para hogares,
+                    oficinas y pequeños negocios.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20asesor%C3%ADa%20para%20configurar%20una%20red%20LAN%20o%20WAN%20con%20MikroTik."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>DHCP y DNS</h3>
+                <p>
+                    Configuración de asignación automática de
+                    direcciones IP y servicios DNS para
+                    facilitar la administración de la red.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20ayuda%20con%20la%20configuraci%C3%B3n%20de%20DHCP%20y%20DNS%20en%20MikroTik."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Firewall y Seguridad</h3>
+                <p>
+                    Configuración de reglas de protección,
+                    control de accesos y medidas de seguridad
+                    para proteger los equipos y la red.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20asesor%C3%ADa%20sobre%20Firewall%20y%20seguridad%20para%20mi%20MikroTik."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Control de Ancho de Banda</h3>
+                <p>
+                    Administración del consumo de Internet
+                    mediante herramientas de control de velocidad
+                    y distribución de recursos de red.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20informaci%C3%B3n%20sobre%20control%20de%20ancho%20de%20banda%20en%20MikroTik."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Configuración Hotspot</h3>
+                <p>
+                    Implementación de portales de acceso,
+                    administración de usuarios y control
+                    de conexiones para redes Wi-Fi públicas o privadas.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20asesor%C3%ADa%20para%20implementar%20un%20Hotspot%20en%20MikroTik."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Administración de Usuarios</h3>
+                <p>
+                    Organización de cuentas de acceso,
+                    permisos y perfiles para facilitar
+                    la administración de los equipos y usuarios.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20ayuda%20con%20la%20administraci%C3%B3n%20de%20usuarios%20en%20MikroTik."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Diagnóstico y Soporte</h3>
+                <p>
+                    Revisión de configuraciones, identificación
+                    de fallas de conectividad y asistencia
+                    técnica para equipos MikroTik.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20soporte%20t%C3%A9cnico%20para%20diagnosticar%20una%20falla%20en%20mi%20MikroTik."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar soporte
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Copias de Seguridad</h3>
+                <p>
+                    Creación y organización de respaldos
+                    de configuración para facilitar la
+                    recuperación ante fallas o cambios.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20ayuda%20para%20crear%20un%20respaldo%20de%20la%20configuraci%C3%B3n%20de%20mi%20MikroTik."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+        </section>
+
+        <section class="contacto">
+            <h2>¿Necesitas configurar tu MikroTik?</h2>
+            <p>
+                Cuéntanos qué equipo tienes, qué versión de RouterOS
+                utilizas y qué servicio necesitas.
+                Revisaremos tu caso para ofrecerte asesoría
+                y una cotización personalizada.
+            </p>
+
+            <a class="boton boton-whatsapp"
+               href="https://wa.me/573107375025?text=Hola,%20necesito%20asesor%C3%ADa%20y%20una%20cotizaci%C3%B3n%20para%20un%20servicio%20MikroTik."
+               target="_blank" rel="noopener noreferrer">
+                Consultar por WhatsApp
+            </a>
+
+            <a class="boton" href="index.html">
+                Volver al inicio
+            </a>
+        </section>
+
+        <section class="otra-necesidad">
+            <h3>¿Tienes otra necesidad tecnológica?</h3>
+            <p>
+                Cuéntanos qué solución estás buscando.
+                Podemos revisar tu necesidad y orientarte.
+            </p>
+
+            <a class="boton boton-whatsapp"
+               href="https://wa.me/573107375025?text=Hola,%20quisiera%20explicarles%20una%20necesidad%20tecnol%C3%B3gica%20para%20recibir%20asesor%C3%ADa%20y%20una%20cotizaci%C3%B3n%20personalizada."
+               target="_blank" rel="noopener noreferrer">
+                Consultar otra necesidad
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Soluciones Tecnológicas - Todos los derechos reservados.</p>
+    </footer>
+
+    <a class="whatsapp-flotante"
+       href="https://wa.me/573107375025?text=Hola,%20necesito%20soporte%20para%20mi%20equipo%20MikroTik."
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp">
+        WhatsApp
+    </a>
+
+</body>
+</html>

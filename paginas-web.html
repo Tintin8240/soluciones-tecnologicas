@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Diseño, creación, publicación y mantenimiento de páginas web para empresas y emprendimientos.">
+    <title>Creación de Páginas Web | Soluciones Tecnológicas</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071426;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0b1f38;
+            padding: 30px 15px;
+            text-align: center;
+            border-bottom: 3px solid #00aaff;
+        }
+
+        header h1 {
+            color: #00aaff;
+            font-size: 32px;
+        }
+
+        header p {
+            color: #d5e8ff;
+            margin-top: 8px;
+        }
+
+        .contenedor {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .introduccion {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .introduccion h2 {
+            color: #00aaff;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        .introduccion p {
+            max-width: 850px;
+            margin: auto;
+            color: #d5e8ff;
+        }
+
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+        }
+
+        .tarjeta {
+            display: flex;
+            flex-direction: column;
+            background: #102b49;
+            border: 1px solid #087fc0;
+            border-radius: 12px;
+            padding: 24px;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+            border-color: #00aaff;
+        }
+
+        .tarjeta h3 {
+            color: #00b7ff;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .tarjeta p {
+            color: #d5e8ff;
+            flex-grow: 1;
+            margin-bottom: 18px;
+        }
+
+        .boton {
+            display: inline-block;
+            margin: 8px 5px;
+            padding: 12px 22px;
+            background: #008ee8;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            text-align: center;
+            transition: background 0.3s;
+        }
+
+        .boton:hover {
+            background: #00b7ff;
+        }
+
+        .boton-whatsapp {
+            background: #168b45;
+        }
+
+        .boton-whatsapp:hover {
+            background: #20aa58;
+        }
+
+        .contacto {
+            text-align: center;
+            margin-top: 45px;
+            padding: 35px 20px;
+            background: #0b1f38;
+            border: 1px solid #087fc0;
+            border-radius: 12px;
+        }
+
+        .contacto h2 {
+            color: #00aaff;
+            margin-bottom: 15px;
+        }
+
+        .contacto p {
+            color: #d5e8ff;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .ventajas {
+            margin-top: 40px;
+            padding: 30px;
+            background: #102b49;
+            border: 1px solid #087fc0;
+            border-radius: 12px;
+        }
+
+        .ventajas h2 {
+            color: #00aaff;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .ventajas ul {
+            max-width: 750px;
+            margin: auto;
+            padding-left: 25px;
+            color: #d5e8ff;
+        }
+
+        .ventajas li {
+            margin-bottom: 10px;
+        }
+
+        .otra-necesidad {
+            margin-top: 25px;
+            padding: 25px 15px;
+            background: #102b49;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .otra-necesidad h3 {
+            color: #00b7ff;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 35px;
+            background: #06101e;
+            color: #b8cce0;
+        }
+
+        .whatsapp-flotante {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            background: #168b45;
+            color: white;
+            text-decoration: none;
+            padding: 14px 19px;
+            border-radius: 30px;
+            font-weight: bold;
+            box-shadow: 0 3px 12px #0008;
+            z-index: 1000;
+        }
+
+        .whatsapp-flotante:hover {
+            background: #20aa58;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 26px;
+            }
+
+            .introduccion h2 {
+                font-size: 24px;
+            }
+
+            .contenedor {
+                padding: 30px 15px;
+            }
+
+            .tarjeta {
+                padding: 20px;
+            }
+
+            .whatsapp-flotante {
+                right: 12px;
+                bottom: 12px;
+                padding: 12px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Creación de Páginas Web</h1>
+        <p>Diseño y desarrollo de sitios web para negocios y emprendimientos</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="introduccion">
+            <h2>Tu Negocio También Merece Estar en Internet</h2>
+            <p>
+                Diseñamos páginas web modernas, funcionales y adaptables
+                a diferentes dispositivos. Te ayudamos a presentar
+                tus productos, servicios y datos de contacto para que
+                tus clientes puedan encontrarte fácilmente.
+            </p>
+        </section>
+
+        <section class="servicios">
+
+            <article class="tarjeta">
+                <h3>Páginas Web Empresariales</h3>
+                <p>
+                    Diseño de sitios web para empresas, negocios
+                    y emprendimientos que desean tener presencia
+                    profesional en Internet.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20quiero%20crear%20una%20p%C3%A1gina%20web%20para%20mi%20empresa%20o%20negocio."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar cotización
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Sitios Web Informativos</h3>
+                <p>
+                    Páginas para presentar información de tu negocio,
+                    historia, servicios, ubicación y medios de contacto.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20una%20p%C3%A1gina%20web%20informativa%20para%20mi%20negocio."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar cotización
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Catálogos de Productos</h3>
+                <p>
+                    Organización y presentación de productos
+                    y servicios mediante catálogos digitales
+                    fáciles de consultar.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20me%20interesa%20crear%20un%20cat%C3%A1logo%20digital%20para%20mis%20productos."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar cotización
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Integración con WhatsApp</h3>
+                <p>
+                    Incorporación de botones de contacto para que
+                    tus visitantes puedan comunicarse directamente
+                    con tu negocio.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20quiero%20integrar%20botones%20de%20WhatsApp%20en%20mi%20p%C3%A1gina%20web."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar información
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Diseño Adaptable</h3>
+                <p>
+                    Sitios web que se adaptan a celulares,
+                    tabletas y computadores para facilitar
+                    la navegación de tus visitantes.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20una%20p%C3%A1gina%20web%20adaptable%20a%20celulares%20y%20computadores."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar cotización
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Publicación de Páginas Web</h3>
+                <p>
+                    Asistencia para publicar tu sitio web
+                    y ponerlo a disposición de tus clientes
+                    a través de Internet.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20ayuda%20para%20publicar%20mi%20p%C3%A1gina%20web%20en%20Internet."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar información
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Actualización de Contenido</h3>
+                <p>
+                    Modificación de textos, imágenes, servicios
+                    y datos de contacto para mantener
+                    tu página web actualizada.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20actualizar%20el%20contenido%20de%20mi%20p%C3%A1gina%20web."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar servicio
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Mantenimiento Web</h3>
+                <p>
+                    Revisión y mantenimiento de sitios web
+                    para conservar su funcionamiento
+                    y presentación.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20mantenimiento%20para%20mi%20p%C3%A1gina%20web."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar servicio
+                </a>
+            </article>
+
+        </section>
+
+        <section class="ventajas">
+            <h2>¿Por qué tener una página web?</h2>
+            <ul>
+                <li>Presenta tu negocio y servicios en Internet.</li>
+                <li>Facilita que tus clientes conozcan lo que ofreces.</li>
+                <li>Permite recibir consultas directamente por WhatsApp.</li>
+                <li>Ofrece información de tu negocio las 24 horas.</li>
+                <li>Fortalece la presencia digital de tu emprendimiento.</li>
+            </ul>
+        </section>
+
+        <section class="contacto">
+            <h2>¿Quieres tener tu propia página web?</h2>
+            <p>
+                Cuéntanos qué tipo de página necesitas,
+                qué actividad desarrolla tu negocio y qué
+                funcionalidades deseas incluir.
+                Te ayudaremos a definir el proyecto y recibirás
+                una cotización personalizada.
+            </p>
+
+            <a class="boton boton-whatsapp"
+               href="https://wa.me/573107375025?text=Hola,%20quiero%20recibir%20asesor%C3%ADa%20y%20una%20cotizaci%C3%B3n%20para%20crear%20mi%20p%C3%A1gina%20web."
+               target="_blank" rel="noopener noreferrer">
+                Consultar por WhatsApp
+            </a>
+
+            <a class="boton" href="index.html">
+                Volver al inicio
+            </a>
+        </section>
+
+        <section class="otra-necesidad">
+            <h3>¿Tienes otra necesidad tecnológica?</h3>
+            <p>
+                Cuéntanos qué solución estás buscando.
+                Podemos revisar tu necesidad y orientarte.
+            </p>
+
+            <a class="boton boton-whatsapp"
+               href="https://wa.me/573107375025?text=Hola,%20quisiera%20explicarles%20una%20necesidad%20tecnol%C3%B3gica%20para%20recibir%20asesor%C3%ADa%20y%20una%20cotizaci%C3%B3n%20personalizada."
+               target="_blank" rel="noopener noreferrer">
+                Consultar otra necesidad
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Soluciones Tecnológicas - Todos los derechos reservados.</p>
+    </footer>
+
+    <a class="whatsapp-flotante"
+       href="https://wa.me/573107375025?text=Hola,%20necesito%20informaci%C3%B3n%20sobre%20dise%C3%B1o%20web."
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp">
+        WhatsApp
+    </a>
+
+</body>
+</html>

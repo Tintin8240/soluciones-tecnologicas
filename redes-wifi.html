@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Servicios de Redes Wi-Fi | Soluciones Tecnológicas</title>
+
+    <meta name="description" content="Configuración de redes Wi-Fi, mejora de cobertura, seguridad inalámbrica, instalación de routers y solución de problemas de conectividad.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071426;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0b1f38;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 3px solid #00aaff;
+        }
+
+        header h1 {
+            color: #00aaff;
+            font-size: 27px;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            border: 1px solid #168cff;
+            padding: 10px 18px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        header a:hover {
+            background: #087be5;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px;
+            background: linear-gradient(135deg, #071426, #103c70);
+        }
+
+        .hero h2 {
+            color: #39a5ff;
+            font-size: clamp(28px, 4vw, 38px);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 18px;
+            color: #d5e8ff;
+        }
+
+        .contenedor {
+            max-width: 1150px;
+            margin: auto;
+            padding: 55px 25px;
+        }
+
+        .titulo {
+            color: #00aaff;
+            text-align: center;
+            font-size: 29px;
+            margin-bottom: 35px;
+        }
+
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 22px;
+        }
+
+        .tarjeta {
+            background: #102b49;
+            border: 1px solid #087fc0;
+            border-radius: 12px;
+            padding: 25px;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+            border-color: #00aaff;
+        }
+
+        .tarjeta h3 {
+            color: #00b7ff;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .tarjeta p {
+            color: #d5e8ff;
+            flex-grow: 1;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: #008ee8;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .boton:hover {
+            background: #00b7ff;
+            color: #071426;
+        }
+
+        .whatsapp {
+            background: #168b45;
+        }
+
+        .whatsapp:hover {
+            background: #20aa58;
+            color: white;
+        }
+
+        .ventajas {
+            background: #0b1f38;
+            border: 1px solid #176bb5;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 50px;
+        }
+
+        .ventajas h2 {
+            color: #00aaff;
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        .ventajas ul {
+            max-width: 750px;
+            margin: auto;
+            list-style: none;
+        }
+
+        .ventajas li {
+            padding: 10px;
+            margin-bottom: 8px;
+            background: #102b49;
+            border-radius: 7px;
+        }
+
+        .ventajas li::before {
+            content: "✓ ";
+            color: #39a5ff;
+            font-weight: bold;
+        }
+
+        .contacto {
+            text-align: center;
+            margin-top: 50px;
+            padding: 40px 25px;
+            background: linear-gradient(135deg, #103c70, #071426);
+            border: 1px solid #176bb5;
+            border-radius: 12px;
+        }
+
+        .contacto h2 {
+            color: #00aaff;
+            margin-bottom: 15px;
+        }
+
+        .contacto h3 {
+            color: #39a5ff;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+
+        .contacto p {
+            color: #d5e8ff;
+        }
+
+        .whatsapp-flotante {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            background: #25d366;
+            color: white;
+            text-decoration: none;
+            padding: 14px 19px;
+            border-radius: 30px;
+            font-weight: bold;
+            box-shadow: 0 3px 12px #0008;
+            z-index: 1000;
+        }
+
+        .whatsapp-flotante:hover {
+            background: #128c7e;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            margin-top: 35px;
+            background: #06101e;
+            color: #b8cce0;
+            border-top: 1px solid #176bb5;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .contenedor {
+                padding: 40px 6%;
+            }
+
+            .hero {
+                padding: 55px 20px;
+            }
+
+            .whatsapp-flotante {
+                right: 15px;
+                bottom: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Soluciones Tecnológicas</h1>
+        <a href="index.html">← Volver al inicio</a>
+    </header>
+
+    <section class="hero">
+
+        <h2>Servicios de Redes Wi-Fi</h2>
+
+        <p>
+            Conectividad, cobertura y estabilidad para tu hogar o empresa.
+            Te ofrecemos asesoría, instalación y configuración de redes
+            inalámbricas adaptadas a tus necesidades.
+        </p>
+
+        <a class="boton whatsapp"
+           href="https://wa.me/573107375025?text=Hola%2C%20necesito%20asesor%C3%ADa%20sobre%20redes%20Wi-Fi%20y%20quisiera%20recibir%20una%20cotizaci%C3%B3n."
+           target="_blank" rel="noopener noreferrer">
+            Solicitar asesoría por WhatsApp
+        </a>
+
+    </section>
+
+    <main class="contenedor">
+
+        <h2 class="titulo">Nuestros Servicios</h2>
+
+        <section class="servicios">
+
+            <article class="tarjeta">
+                <h3>📡 Configuración de Redes Wi-Fi</h3>
+                <p>
+                    Configuración de routers y puntos de acceso
+                    para proporcionar una conexión inalámbrica
+                    adecuada a tus necesidades.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20configurar%20una%20red%20Wi-Fi.%20Quisiera%20recibir%20asesor%C3%ADa."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar servicio
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>📶 Mejora de Cobertura</h3>
+                <p>
+                    Evaluación de la señal Wi-Fi y recomendaciones
+                    para mejorar la cobertura en diferentes espacios
+                    de tu hogar o empresa.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20tengo%20problemas%20de%20cobertura%20Wi-Fi%20y%20necesito%20asesor%C3%ADa."
+                   target="_blank" rel="noopener noreferrer">
+                    Mejorar cobertura
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>🔐 Seguridad Wi-Fi</h3>
+                <p>
+                    Configuración de contraseñas seguras,
+                    protección de la red y revisión de los
+                    dispositivos conectados.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20asesor%C3%ADa%20para%20mejorar%20la%20seguridad%20de%20mi%20red%20Wi-Fi."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar seguridad
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>🛠️ Solución de Problemas</h3>
+                <p>
+                    Diagnóstico de problemas de conexión,
+                    señal débil, desconexiones frecuentes
+                    y dificultades de acceso.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20tengo%20problemas%20con%20mi%20conexi%C3%B3n%20Wi-Fi%20y%20necesito%20soporte%20t%C3%A9cnico."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar soporte
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>🌐 Instalación de Routers</h3>
+                <p>
+                    Instalación y configuración de equipos
+                    de red para hogares, oficinas
+                    y pequeños negocios.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20instalaci%C3%B3n%20y%20configuraci%C3%B3n%20de%20routers."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar instalación
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>⚙️ Optimización de Redes</h3>
+                <p>
+                    Revisión de la configuración de la red
+                    y ajustes para aprovechar mejor
+                    la conexión disponible.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20quisiera%20optimizar%20mi%20red%20Wi-Fi%20y%20recibir%20una%20cotizaci%C3%B3n."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar optimización
+                </a>
+            </article>
+
+        </section>
+
+        <section class="ventajas">
+
+            <h2>¿Por qué elegirnos?</h2>
+
+            <ul>
+                <li>Atención y asesoría personalizada.</li>
+                <li>Evaluación de las necesidades de conectividad.</li>
+                <li>Soluciones para hogares, oficinas y pequeños negocios.</li>
+                <li>Configuración adaptada a los equipos disponibles.</li>
+                <li>Orientación para mejorar la estabilidad de la red.</li>
+                <li>Comunicación directa mediante WhatsApp.</li>
+            </ul>
+
+        </section>
+
+        <section class="contacto">
+
+            <h2>¿Necesitas mejorar tu red Wi-Fi?</h2>
+
+            <p>
+                Cuéntanos qué inconveniente tienes o qué deseas instalar.
+                Revisaremos tu necesidad para ofrecerte asesoría
+                y una cotización personalizada.
+            </p>
+
+            <a class="boton whatsapp"
+               href="https://wa.me/573107375025?text=Hola%2C%20necesito%20mejorar%20mi%20red%20Wi-Fi.%20Quisiera%20recibir%20asesor%C3%ADa%20y%20una%20cotizaci%C3%B3n."
+               target="_blank" rel="noopener noreferrer">
+                Contactar por WhatsApp
+            </a>
+
+            <h3>¿Tienes otra necesidad tecnológica?</h3>
+
+            <p>
+                Explícanos qué necesitas. Podemos orientarte
+                y revisar qué solución se adapta a tu caso.
+            </p>
+
+            <a class="boton whatsapp"
+               href="https://wa.me/573107375025?text=Hola%2C%20quisiera%20explicarles%20una%20necesidad%20tecnol%C3%B3gica%20para%20recibir%20asesor%C3%ADa%20y%20una%20cotizaci%C3%B3n%20personalizada."
+               target="_blank" rel="noopener noreferrer">
+                Consultar otra necesidad tecnológica
+            </a>
+
+            <br>
+
+            <a class="boton" href="index.html">
+                Volver al inicio
+            </a>
+
+        </section>
+
+    </main>
+
+    <a class="whatsapp-flotante"
+       href="https://wa.me/573107375025?text=Hola%2C%20necesito%20asesor%C3%ADa%20sobre%20servicios%20de%20redes%20Wi-Fi."
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp">
+        WhatsApp ✆
+    </a>
+
+    <footer>
+        <p>© 2026 Soluciones Tecnológicas - Todos los derechos reservados.</p>
+        <p>Servicios de redes, conectividad y soporte técnico.</p>
+    </footer>
+
+</body>
+</html>

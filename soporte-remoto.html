@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Soporte técnico remoto para computadores, Windows, programas, impresoras y redes.">
+    <title>Soporte Técnico Remoto | Soluciones Tecnológicas</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071426;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0b1f38;
+            padding: 30px 15px;
+            text-align: center;
+            border-bottom: 3px solid #00aaff;
+        }
+
+        header h1 {
+            color: #00aaff;
+            font-size: 32px;
+        }
+
+        header p {
+            color: #d5e8ff;
+            margin-top: 8px;
+        }
+
+        .contenedor {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .introduccion {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .introduccion h2 {
+            color: #00aaff;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        .introduccion p {
+            max-width: 850px;
+            margin: auto;
+            color: #d5e8ff;
+        }
+
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+        }
+
+        .tarjeta {
+            display: flex;
+            flex-direction: column;
+            background: #102b49;
+            border: 1px solid #087fc0;
+            border-radius: 12px;
+            padding: 24px;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+            border-color: #00aaff;
+        }
+
+        .tarjeta h3 {
+            color: #00b7ff;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .tarjeta p {
+            color: #d5e8ff;
+            flex-grow: 1;
+            margin-bottom: 18px;
+        }
+
+        .boton {
+            display: inline-block;
+            margin: 8px 5px;
+            padding: 12px 22px;
+            background: #008ee8;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            text-align: center;
+            transition: background 0.3s;
+        }
+
+        .boton:hover {
+            background: #00b7ff;
+        }
+
+        .boton-whatsapp {
+            background: #168b45;
+        }
+
+        .boton-whatsapp:hover {
+            background: #20aa58;
+        }
+
+        .contacto {
+            text-align: center;
+            margin-top: 45px;
+            padding: 35px 20px;
+            background: #0b1f38;
+            border: 1px solid #087fc0;
+            border-radius: 12px;
+        }
+
+        .contacto h2 {
+            color: #00aaff;
+            margin-bottom: 15px;
+        }
+
+        .contacto p {
+            color: #d5e8ff;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .aviso {
+            max-width: 850px;
+            margin: 25px auto 0;
+            padding: 18px;
+            background: #102b49;
+            border-left: 4px solid #00aaff;
+            border-radius: 8px;
+            color: #d5e8ff;
+            text-align: left;
+        }
+
+        .otra-necesidad {
+            margin-top: 25px;
+            padding: 25px 15px;
+            background: #102b49;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .otra-necesidad h3 {
+            color: #00b7ff;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 35px;
+            background: #06101e;
+            color: #b8cce0;
+        }
+
+        .whatsapp-flotante {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            background: #168b45;
+            color: white;
+            text-decoration: none;
+            padding: 14px 19px;
+            border-radius: 30px;
+            font-weight: bold;
+            box-shadow: 0 3px 12px #0008;
+            z-index: 1000;
+        }
+
+        .whatsapp-flotante:hover {
+            background: #20aa58;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 26px;
+            }
+
+            .introduccion h2 {
+                font-size: 24px;
+            }
+
+            .contenedor {
+                padding: 30px 15px;
+            }
+
+            .tarjeta {
+                padding: 20px;
+            }
+
+            .whatsapp-flotante {
+                right: 12px;
+                bottom: 12px;
+                padding: 12px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Soporte Técnico Remoto</h1>
+        <p>Asistencia tecnológica para tu hogar o empresa</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="introduccion">
+            <h2>Asistencia Técnica a Distancia</h2>
+            <p>
+                Te ofrecemos orientación y asistencia técnica remota
+                para ayudarte a solucionar problemas de computadores,
+                programas, sistemas operativos y conectividad.
+                Recibe atención desde la comodidad de tu hogar
+                o lugar de trabajo.
+            </p>
+        </section>
+
+        <section class="servicios">
+
+            <article class="tarjeta">
+                <h3>Diagnóstico Remoto</h3>
+                <p>
+                    Evaluación inicial de problemas informáticos
+                    mediante herramientas de asistencia remota
+                    y comunicación con el usuario.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20un%20diagn%C3%B3stico%20remoto%20para%20mi%20computador."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar diagnóstico
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Soporte de Windows</h3>
+                <p>
+                    Orientación para resolver problemas de configuración,
+                    funcionamiento y mantenimiento del sistema operativo.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20soporte%20t%C3%A9cnico%20para%20Windows."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar soporte
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Instalación de Programas</h3>
+                <p>
+                    Asistencia en la instalación y configuración
+                    de programas y aplicaciones compatibles
+                    con tu equipo.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20ayuda%20para%20instalar%20o%20configurar%20un%20programa."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar instalación
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Configuración de Impresoras</h3>
+                <p>
+                    Ayuda con la configuración de impresoras,
+                    conexión al computador y solución de
+                    problemas habituales de impresión.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20ayuda%20para%20configurar%20mi%20impresora."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Redes y Conectividad</h3>
+                <p>
+                    Asistencia para identificar problemas
+                    de conexión a Internet, redes locales
+                    y configuración de dispositivos.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20ayuda%20con%20un%20problema%20de%20redes%20o%20conectividad."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar soporte
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Optimización del Sistema</h3>
+                <p>
+                    Revisión de configuraciones y recomendaciones
+                    para mejorar el funcionamiento general
+                    del computador.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20asesor%C3%ADa%20para%20optimizar%20mi%20computador."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Asesoría Técnica</h3>
+                <p>
+                    Orientación sobre el uso de herramientas,
+                    programas y recursos tecnológicos
+                    para facilitar tus actividades.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20quisiera%20recibir%20asesor%C3%ADa%20t%C3%A9cnica%20sobre%20un%20tema%20tecnol%C3%B3gico."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar asesoría
+                </a>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Configuración de Equipos</h3>
+                <p>
+                    Asistencia en la configuración de dispositivos
+                    y periféricos compatibles con tu computador.
+                </p>
+                <a class="boton boton-whatsapp"
+                   href="https://wa.me/573107375025?text=Hola,%20necesito%20ayuda%20para%20configurar%20un%20equipo%20o%20dispositivo."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar configuración
+                </a>
+            </article>
+
+        </section>
+
+        <section class="contacto">
+            <h2>¿Necesitas asistencia técnica remota?</h2>
+            <p>
+                Escríbenos por WhatsApp y cuéntanos qué problema
+                presenta tu computador o qué servicio necesitas.
+                Revisaremos tu caso para ofrecerte asesoría
+                y una cotización personalizada.
+            </p>
+
+            <a class="boton boton-whatsapp"
+               href="https://wa.me/573107375025?text=Hola,%20necesito%20asesor%C3%ADa%20y%20una%20cotizaci%C3%B3n%20para%20soporte%20t%C3%A9cnico%20remoto."
+               target="_blank" rel="noopener noreferrer">
+                Solicitar soporte por WhatsApp
+            </a>
+
+            <a class="boton" href="index.html">
+                Volver al inicio
+            </a>
+
+            <div class="aviso">
+                <strong>Importante:</strong>
+                La asistencia remota se realiza con autorización
+                del usuario. Antes de iniciar una sesión se explicará
+                el procedimiento y se acordará el acceso al equipo.
+            </div>
+        </section>
+
+        <section class="otra-necesidad">
+            <h3>¿Tienes otra necesidad tecnológica?</h3>
+            <p>
+                Cuéntanos qué solución estás buscando.
+                Podemos revisar tu necesidad y orientarte.
+            </p>
+
+            <a class="boton boton-whatsapp"
+               href="https://wa.me/573107375025?text=Hola,%20quisiera%20explicarles%20una%20necesidad%20tecnol%C3%B3gica%20para%20recibir%20asesor%C3%ADa%20y%20una%20cotizaci%C3%B3n%20personalizada."
+               target="_blank" rel="noopener noreferrer">
+                Consultar otra necesidad
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Soluciones Tecnológicas - Todos los derechos reservados.</p>
+    </footer>
+
+    <a class="whatsapp-flotante"
+       href="https://wa.me/573107375025?text=Hola,%20necesito%20asistencia%20t%C3%A9cnica%20remota."
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp">
+        WhatsApp
+    </a>
+
+</body>
+</html>

@@ -1,0 +1,428 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Servicios de Electrónica | Soluciones Tecnológicas</title>
+
+    <meta name="description" content="Servicios de electrónica: diagnóstico, mantenimiento, revisión de fuentes de alimentación, tarjetas electrónicas, componentes y equipos de comunicación.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071426;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #06101f;
+            padding: 22px 8%;
+            border-bottom: 2px solid #078bff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #168cff;
+            font-size: 23px;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            border: 1px solid #168cff;
+            padding: 10px 18px;
+            border-radius: 8px;
+        }
+
+        header a:hover {
+            background: #087be5;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px;
+            background: linear-gradient(135deg, #071426, #103c70);
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 20px;
+            color: #39a5ff;
+        }
+
+        .hero p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 18px;
+            color: #d8e8f8;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 25px;
+            background: #087d35;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .boton:hover {
+            background: #0ba94a;
+            transform: translateY(-2px);
+        }
+
+        section {
+            padding: 55px 8%;
+        }
+
+        .titulo {
+            text-align: center;
+            color: #39a5ff;
+            font-size: 29px;
+            margin-bottom: 35px;
+        }
+
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .tarjeta {
+            background: #10243c;
+            padding: 27px;
+            border: 1px solid #176bb5;
+            border-radius: 12px;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+            border-color: #39a5ff;
+        }
+
+        .tarjeta h3 {
+            color: #39a5ff;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .tarjeta p {
+            color: #d6e3f0;
+            flex-grow: 1;
+        }
+
+        .beneficios {
+            background: #0b1c30;
+        }
+
+        .beneficios ul {
+            max-width: 750px;
+            margin: auto;
+            list-style: none;
+        }
+
+        .beneficios li {
+            padding: 12px;
+            margin-bottom: 10px;
+            background: #102b49;
+            border-radius: 7px;
+        }
+
+        .beneficios li::before {
+            content: "✓ ";
+            color: #39a5ff;
+            font-weight: bold;
+        }
+
+        .contacto {
+            text-align: center;
+            background: linear-gradient(135deg, #103c70, #071426);
+        }
+
+        .contacto p {
+            font-size: 17px;
+            color: #e1edfa;
+        }
+
+        .contacto h3 {
+            color: #39a5ff;
+            margin-top: 30px;
+        }
+
+        .whatsapp-flotante {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            background: #25d366;
+            color: white;
+            padding: 14px 19px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 12px #0008;
+            z-index: 100;
+        }
+
+        footer {
+            background: #040c17;
+            text-align: center;
+            padding: 25px;
+            color: #a9bfd5;
+            border-top: 1px solid #176bb5;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            section {
+                padding: 40px 6%;
+            }
+
+            .whatsapp-flotante {
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Soluciones Tecnológicas</h2>
+        <a href="index.html">← Volver al inicio</a>
+    </header>
+
+    <div class="hero">
+
+        <h1>Servicios de Electrónica</h1>
+
+        <p>
+            Ofrecemos servicios de diagnóstico, mantenimiento y
+            revisión de equipos electrónicos, tarjetas, componentes
+            y sistemas de alimentación. Nuestro objetivo es identificar
+            fallas y encontrar soluciones técnicas adecuadas para
+            tus dispositivos electrónicos.
+        </p>
+
+        <a class="boton"
+           href="https://wa.me/573107375025?text=Hola%2C%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20servicios%20de%20electr%C3%B3nica."
+           target="_blank" rel="noopener noreferrer">
+            Solicitar servicio por WhatsApp
+        </a>
+
+    </div>
+
+    <section>
+
+        <h2 class="titulo">Nuestros Servicios de Electrónica</h2>
+
+        <div class="servicios">
+
+            <div class="tarjeta">
+                <h3>🔍 Diagnóstico Electrónico</h3>
+                <p>
+                    Evaluación técnica de equipos electrónicos
+                    para identificar posibles fallas y determinar
+                    alternativas de reparación.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20un%20diagn%C3%B3stico%20electr%C3%B3nico."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar diagnóstico
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🔧 Mantenimiento Electrónico</h3>
+                <p>
+                    Revisión y mantenimiento preventivo de equipos,
+                    conexiones y componentes electrónicos.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20mantenimiento%20electr%C3%B3nico."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar servicio
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>⚡ Fuentes de Alimentación</h3>
+                <p>
+                    Revisión técnica de fuentes de alimentación,
+                    adaptadores y sistemas de suministro eléctrico
+                    de equipos electrónicos.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20revisi%C3%B3n%20de%20una%20fuente%20de%20alimentaci%C3%B3n."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar revisión
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🔌 Tarjetas Electrónicas</h3>
+                <p>
+                    Inspección y diagnóstico de tarjetas electrónicas,
+                    identificación de componentes y evaluación
+                    de posibles daños.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20revisi%C3%B3n%20de%20una%20tarjeta%20electr%C3%B3nica."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar revisión
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>📡 Equipos de Comunicación</h3>
+                <p>
+                    Revisión de equipos de comunicación,
+                    dispositivos de red y componentes
+                    relacionados con conectividad.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20revisi%C3%B3n%20de%20un%20equipo%20de%20comunicaci%C3%B3n."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar servicio
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🔬 Componentes Electrónicos</h3>
+                <p>
+                    Identificación y evaluación de resistencias,
+                    condensadores, diodos, transistores y otros
+                    componentes electrónicos.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20asesor%C3%ADa%20sobre%20componentes%20electr%C3%B3nicos."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar asesoría
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🛠️ Soldadura Electrónica</h3>
+                <p>
+                    Revisión de uniones y conexiones electrónicas,
+                    según el estado y las condiciones del equipo.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20soldadura%20electr%C3%B3nica."
+                   target="_blank" rel="noopener noreferrer">
+                    Consultar servicio
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>💡 Asesoría Técnica</h3>
+                <p>
+                    Orientación sobre funcionamiento,
+                    mantenimiento y cuidado de dispositivos
+                    y sistemas electrónicos.
+                </p>
+                <a class="boton"
+                   href="https://wa.me/573107375025?text=Hola%2C%20quisiera%20recibir%20asesor%C3%ADa%20t%C3%A9cnica%20en%20electr%C3%B3nica."
+                   target="_blank" rel="noopener noreferrer">
+                    Solicitar asesoría
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="beneficios">
+
+        <h2 class="titulo">¿Por qué elegirnos?</h2>
+
+        <ul>
+            <li>Atención personalizada.</li>
+            <li>Diagnóstico técnico de equipos electrónicos.</li>
+            <li>Evaluación de componentes y circuitos.</li>
+            <li>Soluciones adaptadas a cada necesidad.</li>
+            <li>Comunicación directa con el técnico.</li>
+            <li>Atención mediante WhatsApp.</li>
+        </ul>
+
+    </section>
+
+    <section class="contacto">
+
+        <h2 class="titulo">¿Necesitas un servicio de electrónica?</h2>
+
+        <p>
+            Cuéntanos qué equipo necesitas revisar.
+            Evaluaremos tu solicitud para orientarte sobre
+            el servicio y ofrecerte una cotización.
+        </p>
+
+        <a class="boton"
+           href="https://wa.me/573107375025?text=Hola%2C%20necesito%20un%20servicio%20de%20electr%C3%B3nica.%20Quisiera%20recibir%20asesor%C3%ADa%20y%20una%20cotizaci%C3%B3n."
+           target="_blank" rel="noopener noreferrer">
+            Contactar por WhatsApp
+        </a>
+
+        <h3>¿Tienes otra necesidad tecnológica?</h3>
+
+        <p>
+            Explícanos qué necesitas. Podemos orientarte
+            y revisar qué solución se adapta a tu caso.
+        </p>
+
+        <a class="boton"
+           href="https://wa.me/573107375025?text=Hola%2C%20quisiera%20consultar%20otra%20necesidad%20tecnol%C3%B3gica."
+           target="_blank" rel="noopener noreferrer">
+            Consultar otra necesidad tecnológica
+        </a>
+
+    </section>
+
+    <a class="whatsapp-flotante"
+       href="https://wa.me/573107375025?text=Hola%2C%20quisiera%20recibir%20asesor%C3%ADa%20sobre%20sus%20servicios."
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp">
+        WhatsApp ✆
+    </a>
+
+    <footer>
+        <p>© 2026 Soluciones Tecnológicas</p>
+        <p>Servicios de electrónica, mantenimiento, redes y soporte técnico.</p>
+    </footer>
+
+</body>
+</html>
+```

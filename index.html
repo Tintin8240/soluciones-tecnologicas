@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Soluciones Tecnológicas: mantenimiento de computadores, redes Wi-Fi, MikroTik y soporte técnico.">
+
+    <meta name="description" content="Soluciones Tecnológicas: mantenimiento de computadores, redes Wi-Fi, MikroTik, electrónica, soporte remoto y creación de páginas web.">
+
     <title>Soluciones Tecnológicas | Servicio Técnico</title>
 
     <style>
@@ -134,6 +136,8 @@
             border: 1px solid #1d4266;
             border-radius: 12px;
             transition: 0.3s;
+            display: flex;
+            flex-direction: column;
         }
 
         .service-card:hover {
@@ -154,6 +158,25 @@
         .service-card p {
             color: #c5d6e8;
             font-size: 14px;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .service-link {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            padding: 11px 15px;
+            border-radius: 7px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .service-link:hover {
+            background: #38bdf8;
+            color: #071426;
         }
 
         .about {
@@ -176,12 +199,49 @@
             margin-bottom: 25px;
         }
 
+        .whatsapp-button {
+            background: #168b45;
+        }
+
+        .whatsapp-button:hover {
+            background: #20aa58;
+            color: white;
+        }
+
         footer {
             background: #030c18;
             text-align: center;
             padding: 25px;
             color: #91a7bf;
             font-size: 13px;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            color: white;
+            padding: 14px 20px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+            z-index: 9999;
+            transition: 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            background: #128C7E;
+            transform: scale(1.05);
+        }
+
+        .whatsapp-float strong {
+            font-size: 24px;
         }
 
         @media (max-width: 600px) {
@@ -200,6 +260,11 @@
 
             section {
                 padding: 55px 7%;
+            }
+
+            .whatsapp-float {
+                bottom: 18px;
+                right: 15px;
             }
         }
     </style>
@@ -222,20 +287,27 @@
 
         <section class="hero" id="inicio">
             <div class="hero-content">
-                <h1>La tecnología que necesitas, <span>en buenas manos.</span></h1>
+
+                <h1>
+                    La tecnología que necesitas,
+                    <span>en buenas manos.</span>
+                </h1>
 
                 <p>
                     Soluciones informáticas, mantenimiento de computadores,
-                    redes Wi-Fi y soporte técnico para tu hogar o negocio.
+                    redes Wi-Fi, electrónica, creación de páginas web
+                    y soporte técnico para tu hogar o negocio.
                 </p>
 
                 <a href="#servicios" class="button">
                     Conoce nuestros servicios
                 </a>
+
             </div>
         </section>
 
         <section id="servicios">
+
             <div class="section-title">
                 <h2>Nuestros servicios</h2>
                 <p>Soluciones tecnológicas para tus necesidades.</p>
@@ -245,62 +317,106 @@
 
                 <div class="service-card">
                     <div class="service-icon">💻</div>
+
                     <h3>Mantenimiento de computadores</h3>
+
                     <p>
-                        Mantenimiento preventivo, diagnóstico y optimización
-                        de equipos informáticos.
+                        Mantenimiento preventivo, diagnóstico,
+                        optimización, respaldo y recuperación
+                        de información.
                     </p>
+
+                    <a href="mantenimiento.html" class="service-link">
+                        Ver servicio
+                    </a>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">📡</div>
+
                     <h3>Redes y Wi-Fi</h3>
+
                     <p>
-                        Configuración de redes inalámbricas y solución
+                        Configuración de redes inalámbricas,
+                        mejora de cobertura y solución
                         de problemas de conectividad.
                     </p>
+
+                    <a href="redes-wifi.html" class="service-link">
+                        Ver servicio
+                    </a>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">🌐</div>
+
                     <h3>Configuración MikroTik</h3>
+
                     <p>
-                        Asesoría y configuración de routers y administración
-                        de redes.
+                        Configuración de routers, administración
+                        de redes, seguridad y control
+                        de ancho de banda.
                     </p>
+
+                    <a href="mikrotik.html" class="service-link">
+                        Ver servicio
+                    </a>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">🛠️</div>
+
                     <h3>Soporte técnico remoto</h3>
+
                     <p>
-                        Orientación y asistencia informática a distancia
-                        para resolver problemas tecnológicos.
+                        Orientación y asistencia informática
+                        a distancia para resolver problemas
+                        tecnológicos.
                     </p>
+
+                    <a href="soporte-remoto.html" class="service-link">
+                        Ver servicio
+                    </a>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">⚡</div>
-                    <h3>Electrónica</h3>
+
+                    <h3>Servicios de electrónica</h3>
+
                     <p>
-                        Diagnóstico y asesoría en soluciones electrónicas
-                        básicas.
+                        Diagnóstico, mantenimiento y asesoría
+                        técnica en equipos y componentes
+                        electrónicos.
                     </p>
+
+                    <a href="electronica.html" class="service-link">
+                        Ver servicio
+                    </a>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">🖥️</div>
-                    <h3>Páginas web</h3>
+
+                    <h3>Creación de páginas web</h3>
+
                     <p>
-                        Diseño de páginas web modernas para empresas,
-                        emprendimientos y profesionales.
+                        Diseño de páginas web modernas y adaptables
+                        para empresas, emprendimientos
+                        y profesionales.
                     </p>
+
+                    <a href="paginas-web.html" class="service-link">
+                        Ver servicio
+                    </a>
                 </div>
 
             </div>
+
         </section>
 
         <section class="about" id="nosotros">
+
             <div class="section-title">
                 <h2>Sobre nosotros</h2>
             </div>
@@ -311,9 +427,11 @@
                 herramientas digitales. Nuestro objetivo es brindar atención
                 clara, confiable y profesional.
             </p>
+
         </section>
 
         <section class="contact" id="contacto">
+
             <div class="section-title">
                 <h2>¿Necesitas ayuda?</h2>
             </div>
@@ -323,9 +441,16 @@
                 tecnológicas.
             </p>
 
-            <a href="mailto:contacto@ejemplo.com" class="button">
-                Escríbenos por correo
+            <a
+                href="https://wa.me/573107375025?text=Hola,%20estoy%20interesado%20en%20sus%20servicios."
+                class="button whatsapp-button"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                Contáctanos por WhatsApp
+
             </a>
+
         </section>
 
     </main>
@@ -334,53 +459,18 @@
         <p>© 2026 Soluciones Tecnológicas. Todos los derechos reservados.</p>
         <p>Diseño web y soluciones informáticas.</p>
     </footer>
-<!-- BOTÓN FLOTANTE DE WHATSAPP -->
-<a href="https://wa.me/573107375025?text=Hola%2C%20estoy%20interesado%20en%20sus%20servicios."
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Contactar por WhatsApp">
 
-    <span>WhatsApp</span>
-    <strong>✆</strong>
+    <a
+        href="https://wa.me/573107375025?text=Hola,%20estoy%20interesado%20en%20sus%20servicios."
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp">
 
-</a>
+        <span>WhatsApp</span>
+        <strong>✆</strong>
 
-<style>
-.whatsapp-float {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    background: #25D366;
-    color: white;
-    padding: 14px 20px;
-    border-radius: 50px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: bold;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
-    z-index: 9999;
-    transition: 0.3s;
-}
+    </a>
 
-.whatsapp-float:hover {
-    background: #128C7E;
-    transform: scale(1.05);
-}
-
-.whatsapp-float strong {
-    font-size: 24px;
-}
-
-@media (max-width: 600px) {
-    .whatsapp-float {
-        bottom: 18px;
-        right: 15px;
-    }
-}
-</style>
 </body>
 </html>
